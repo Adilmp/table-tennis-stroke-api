@@ -53,6 +53,6 @@ def predict(video: UploadFile = File(...)):
 def health():
     return {
         "status": "ok",
-        "model": "videomae-base-Vsl-Lab-PC-V10",
+        "model": "Adilmp/table-tennis-videomae",
         "device": "cuda" if torch.cuda.is_available() else "cpu"
     }
